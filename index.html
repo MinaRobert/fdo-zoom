@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<title>FDO Radar - Zoom</title>
+</head>
+<body style="font-family:sans-serif;padding:40px">
+<p id="m">This page only works right after you press Allow on Zoom.</p>
+<script>
+var q = location.search;
+if (/[?&]code=/.test(q)) {
+  document.getElementById('m').textContent = 'Sending you back to Radar...';
+  location.replace('http://localhost:8000/zoom/connected' + q);
+}
+</script>
+</body>
+</html>
